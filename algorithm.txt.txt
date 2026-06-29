@@ -1,7 +1,20 @@
 activity 1
 Step 1: Start
-Step 2: input num1
-Step 3: input num2 
-Step 4: Sum = num2
-Step 5: display sum
-Step 6: End
+Step 2: Ask the user to enter the first number. store as num1.
+Step 3: Ask the user to enter the second number. store as num2.
+Step 4: Compute num1 + num2.
+Step 5: Display sum.
+Step 6: End .
+
+activity 2
+Step 1: Start.
+Step 2: Ask the user for the first score. Store as score1.
+Step 3: Ask the user for the first score. Store as score2.
+STEP 3: Ask the user for the first score. Store as score3.
+
+Activity 3 
+Step 1: Start. 
+Step 2: Ask the user for a number.
+Step 3: Check if the number is MOD 2 = 0
+Step 4: If true. Display "Even"
+Step 5: If false. Display "odd"
