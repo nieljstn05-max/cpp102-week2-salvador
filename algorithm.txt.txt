@@ -1,0 +1,7 @@
+activity 1
+Step 1: Start
+Step 2: input num1
+Step 3: input num2 
+Step 4: Sum = num2
+Step 5: display sum
+Step 6: End
